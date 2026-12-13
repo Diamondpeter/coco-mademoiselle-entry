@@ -1,31 +1,29 @@
 """Sunlit Coco - an original inspired-by perfume recipe.
 
-Method: I drafted by layer ratio first (top brightest, heart floral,
-base warm), then rewrote for a beginner mixing at a kitchen table.
-The program simply writes the finished recipe to the output file.
+Method: drafted by layer ratio first (top brightest, heart floral,
+base warm), then revised after checking the balance: bergamot is
+now specified FCF (sun-safe), patchouli is trimmed so it stays
+clean rather than earthy, lychee is raised to lift the heart, and
+the rest is lengthened with a paper-strip test before skin.
 """
 
 import os
 
-# Pass 1 draft kept for the record (too vague on quantities):
-# "Mix citrus, rose, jasmine and patchouli oils in alcohol and rest."
-# Pass 2 below gives every note a drop count and an order to add it.
-
 RECIPE = (
-    "Sunlit Coco, a 30ml inspired-by spray. You need a small glass "
-    "spray bottle, a teaspoon and perfumer's alcohol (or plain vodka).\n"
-    "1. Base first, straight in the bottle: patchouli 6 drops, vetiver 3, "
-    "vanilla 4, white musk 5. Swirl 10 seconds; this warm floor is what "
-    "lasts on skin.\n"
-    "2. Heart: May rose 6, jasmine 5, lychee 4. Swirl again; the lychee "
-    "keeps the flowers bright, never powdery.\n"
-    "3. Top: Sicilian orange 8, bergamot 7, added last so the citrus "
-    "stays sparkling instead of going flat.\n"
-    "4. Top up with 25ml alcohol, cap and shake 20 seconds.\n"
-    "5. Rest 48 hours in a dark cupboard, shaking once a day, then spray. "
-    "No filtering, no lab gear: bright citrus over rose and jasmine, "
-    "settling into clean patchouli-vanilla musk. Patch-test first; keep "
-    "off broken skin and away from flame."
+    "Sunlit Coco, a 30ml inspired-by spray. Use a glass spray bottle, "
+    "pipettes and perfumer's alcohol (vodka works but smells weaker).\n"
+    "1. Base first, in the bottle: patchouli 5 drops, vetiver 2, "
+    "vanilla 4, white musk 6. Swirl 10 seconds; this clean warm floor "
+    "is what lingers on skin.\n"
+    "2. Heart: May rose 7, jasmine 5, lychee 5. Swirl again; extra "
+    "lychee keeps the flowers juicy, never powdery.\n"
+    "3. Top last: Sicilian orange 8, bergamot FCF 6, so citrus stays "
+    "sparkling and sun-safe instead of going flat.\n"
+    "4. Add 25ml alcohol, cap, shake 20 seconds. Rest 48 hours dark "
+    "and cool, shaking daily; it smells rounder after a week.\n"
+    "5. Test on a paper strip first, then one wrist. Bright citrus "
+    "over rose-jasmine, settling into patchouli-vanilla musk. "
+    "Patch-test; keep off broken skin, away from flame."
 )
 
 
